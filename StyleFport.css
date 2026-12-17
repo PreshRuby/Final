@@ -447,7 +447,7 @@ footer h3 {
   }
 }
 
-/* Desktop: never show the mobile dropdown */
+
 @media (min-width: 769px) {
   .menu-pullout {
     display: none !important;
